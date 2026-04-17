@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMK Contoh</title>
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {font-family: Arial, sans-serif;}
+
+    header {
+      background: url('foto-sekolah.jpg');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+      position: relative;
+    }
+
+    header::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.5);
+      z-index: 1;
+    }
+
+    header h1, header p, .btn {
+      position: relative;
+      z-index: 2;
+    }
+
+    header h1 {font-size: 30px;}
+    header p {margin-top:10px;}
+
+    .btn {
+      display:inline-block;
+      margin-top:15px;
+      background: orange;
+      color:white;
+      padding:10px 20px;
+      border-radius:20px;
+      text-decoration:none;
+    }
+
+    section {padding: 30px 20px;}
+
+    .program {
+      background:#f4f4f4;
+      text-align:center;
+    }
+
+    .card {
+      background:white;
+      border-radius:10px;
+      overflow:hidden;
+      margin:15px 0;
+      box-shadow:0 2px 5px rgba(0,0,0,0.1);
+      padding-bottom:15px;
+    }
+
+    .card img {width:100%;}
+
+    .card h3 {
+      background:green;
+      color:white;
+      padding:10px;
+    }
+
+    .card a {
+      display:inline-block;
+      margin-top:10px;
+      background:green;
+      color:white;
+      padding:8px 15px;
+      border-radius:15px;
+      text-decoration:none;
+    }
+
+    /* Footer Modern Minimalis */
+    footer {
+      background: #111;
+      color: #ccc;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    footer h3 {
+      color: white;
+      margin-bottom: 5px;
+      font-size: 16px;
+    }
+
+    footer p {
+      margin: 3px 0;
+    }
+
+    .footer-bottom {
+      margin-top: 10px;
+      font-size: 12px;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Sekolah Menengah Kejuruan Berbasis Pondok Pesantren</h1>
+  <p>Mengintegrasikan ilmu kejuruan dengan nilai keislaman</p>
+  <a href="profil.html" class="btn">Lihat Profil</a>
+</header>
+
+<section class="program">
+  <h2>Program Keahlian</h2>
+
+  <div class="card">
+    <img src="tkj.jpg" alt="TKJ">
+    <h3>Teknik Komputer dan Jaringan</h3>
+    <a href="tkj.html">Selengkapnya</a>
+  </div>
+
+  <div class="card">
+    <img src="tsm.jpg" alt="TSM">
+    <h3>Teknik Sepeda Motor</h3>
+    <a href="tsm.html">Selengkapnya</a>
+  </div>
+</section>
+
+<footer>
+  <h3>SMK Contoh</h3>
+  <p>Jl. Contoh Alamat No.123</p>
+  <p>08123456789</p>
+  <div class="footer-bottom">© 2026 All Rights Reserved</div>
+</footer>
+
+</body>
+</html>
